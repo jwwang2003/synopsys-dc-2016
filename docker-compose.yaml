@@ -1,0 +1,19 @@
+services:
+  synopsys-dc:
+    image: synopsys-dc-2016
+    container_name: synopsys-dc-2016
+    hostname: synopsys-host
+    mac_address: "02:42:ac:11:00:02"
+
+    ports:
+      - "27000:27000"
+
+    environment:
+      START_LMGRD: "1"
+
+    volumes:
+      - ./licenses:/licenses
+      - ./project:/home/synopsys/work
+
+    tty: true
+    stdin_open: true
