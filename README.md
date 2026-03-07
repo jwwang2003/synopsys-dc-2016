@@ -281,6 +281,7 @@ services:
 
 # References
 
+- Inspiration for dockerized Synopsys tools: [GitHub](https://github.com/limerainne/Dockerize-EDA)
 - Synopsys 2016 suite installation reference: [CSDN](https://blog.csdn.net/qq_33589780/article/details/108720685)
 - BaiduNetdisk for Synopsys 2016: [百度网盘](https://pan.baidu.com/s/1mWxVQaiARlmwgBCzjeJj1w?pwd=ebyq)
 - Patch regarding running a FlexLM License Server in a docker container: [serverfault](https://serverfault.com/questions/922532/running-flexlm-license-server-in-a-docker-container)
