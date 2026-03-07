@@ -114,6 +114,12 @@ There are a few things to keep in mind when running the container:
 - Upon the first start of the container, allow for **15-30s** for the license server to start up before any synopsys tools can be used
 - `-e START_LMGRD=1` means the container will start the FlexLM license manager (`lmgrd`) automatically at startup.
 
+### Pull pre-built image
+
+```
+docker pull [REDACTED]/synopsys-dc-2016:latest
+docker tag [REDACTED]/synopsys-dc-2016:latest synopsys-dc-2016:latest
+```
 
 ### Docker run commands by terminal
 
@@ -132,7 +138,7 @@ docker run -it \
   bash
 ```
 
-#### Ubuntu (X11/GUI)
+#### Ubuntu (X11/GUI) [Untested]
 
 On host, allow local Docker containers to access X11:
 
@@ -158,7 +164,7 @@ docker run -it \
   bash
 ```
 
-#### WSL (X11/GUI via WSLg)
+#### WSL (X11/GUI via WSLg) [Tested]
 
 ```bash
 docker run -it \
@@ -208,7 +214,7 @@ docker run -it ^
   bash
 ```
 
-#### macOS Apple Silicon (M1/M2/M3)
+#### macOS Apple Silicon (M1/M2/M3) [Untested]
 
 For GUI/X11 apps on macOS, install and start `XQuartz`, then run:
 
@@ -261,9 +267,13 @@ services:
 6. Run tcl script to start flow: `source compile.tcl`
 
 
-### Startup
+### Basic
 
 ![](./images/demo1.png)
+
+### Running on macOS
+
+![](./images/macos1.png)
 
 # References
 
