@@ -1,7 +1,11 @@
-# Ignore Synopsys SPF output files
+# Ignore Synopsys SPF files
 installer_files/*.spf
 installer_files/scl_keygen/*
 installer_files/Installer3.2/*
 
 # Keep placeholder files so empty folders can be tracked
 !.gitkeep
+
+# Ignore technology file
+
+**/*/lib/*.db

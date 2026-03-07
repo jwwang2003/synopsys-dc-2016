@@ -1,12 +1,13 @@
 services:
-  synopsys-dc:
+  synopsys-dc-2016:
+    platform: linux/amd64
     image: synopsys-dc-2016
     container_name: synopsys-dc-2016
     hostname: synopsys-host
     mac_address: "02:42:ac:11:00:02"
 
-    ports:
-      - "27000:27000"
+    # ports:
+    #   - "27000:27000"
 
     environment:
       START_LMGRD: "1"
