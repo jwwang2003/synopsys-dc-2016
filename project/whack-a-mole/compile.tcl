@@ -5,11 +5,11 @@
 # Function		: DC scripts
 #====================================================================
 
-set SRC_HOME			"/home/synopsys/work/final_src/v_src"
+set SRC_HOME			"/home/synopsys/work/whack-a-mole/v_src"
 set LIB_HOME			"/home/synopsys/work/lib"
 set LIBRARY_NAME		"fde_dc"
 set FILE_LIST			"top interval_counter lfsr_prng unique_selector whackamole_fsm four_digit_seg seven_seg btn_debounce"
-set RESULT_HOME			"/home/synopsys/work/final_src/result"
+set RESULT_HOME			"/home/synopsys/work/whack-a-mole/result"
 
 #set WIRELOAD_NAME "ForQA"
 

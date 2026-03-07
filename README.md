@@ -275,6 +275,10 @@ services:
 
 ![](./images/macos1.png)
 
+### Running `design_vision` on WSL
+
+![](./images/wsl_gui.png)
+
 # References
 
 - Synopsys 2016 suite installation reference: [CSDN](https://blog.csdn.net/qq_33589780/article/details/108720685)
